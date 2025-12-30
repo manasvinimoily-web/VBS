@@ -9,5 +9,4 @@ public class VbsApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(VbsApplication.class, args);
 	}
-
 }
